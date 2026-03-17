@@ -1,0 +1,12 @@
+﻿<Window x:Class="CalculationJournalApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Калькулятор" Height="400" Width="300">
+    <StackPanel Margin="20">
+        <TextBox Text="{Binding Input}" Margin="5"/>
+        <Button Content="Обчислити" Command="{Binding CalculateCommand}" Margin="5"/>
+        <TextBlock Text="{Binding Result}" FontSize="18" Margin="5"/>
+        <TextBlock Text="Історія:" Margin="5"/>
+        <ListBox ItemsSource="{Binding History}" Height="150"/>
+    </StackPanel>
+</Window>
